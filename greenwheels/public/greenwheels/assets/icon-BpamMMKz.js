@@ -1,0 +1,2 @@
+const c="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%20fill='none'%3e%3crect%20width='32'%20height='32'%20rx='8'%20fill='%23065f46'/%3e%3cpath%20d='M8%2020h16l-2%204H10l-2-4z'%20fill='%2334d399'/%3e%3crect%20x='7'%20y='12'%20width='18'%20height='7'%20rx='2'%20fill='%23ecfdf5'/%3e%3ccircle%20cx='10'%20cy='21'%20r='2'%20fill='%23ecfdf5'/%3e%3ccircle%20cx='22'%20cy='21'%20r='2'%20fill='%23ecfdf5'/%3e%3c/svg%3e";export{c as i};
+//# sourceMappingURL=icon-BpamMMKz.js.map

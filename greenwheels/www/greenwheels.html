@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/assets/greenwheels/greenwheels/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Green Wheels</title>
+    <script type="module" crossorigin src="/assets/greenwheels/greenwheels/assets/index-D22WaHp6.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/greenwheels/greenwheels/assets/index-DEzaL2Wf.css">
+  </head>
+  <body>
+    <div id="app"></div>
+  
+          <script>
+              {% for key in boot %}
+              window["{{ key }}"] = {{ boot[key] | tojson }};
+              {% endfor %}
+          </script>
+          </body>
+          
+</html>

@@ -2,6 +2,30 @@
 
 ERPNext Customisations for Green Wheels Transport and Contracting LLC
 
+### Custom UI
+
+Green Wheels includes a Vue 3 + Frappe UI frontend at `/greenwheels`.
+
+**Development**
+
+```bash
+cd apps/greenwheels/frontend
+yarn
+yarn dev
+```
+
+Open `http://mysite.local:8080/greenwheels` (ensure bench is running and `ignore_csrf: 1` is set in site config for dev).
+
+**Production build**
+
+```bash
+cd apps/greenwheels/frontend
+yarn build
+bench --site mysite.local clear-cache
+```
+
+Then open `http://mysite.local/greenwheels`.
+
 ### Installation
 
 You can install this app using the [bench](https://github.com/frappe/bench) CLI:
